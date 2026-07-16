@@ -1,0 +1,40 @@
+# Auto-detect text files and normalize line endings
+* text=auto
+
+# Force LF for shell scripts and Gradle build files
+*.sh text eol=lf
+*.gradle text eol=lf
+
+# Use CRLF for Windows batch files
+*.bat text eol=crlf
+
+# Mark common binary types
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.jar binary
+*.aar binary
+*.zip binary
+*.exe binary
+*.dll binary
+*.so binary
+*.keystore binary
+*.jks binary
+
+# Ensure text files use normalized encoding
+*.properties text
+*.xml text
+*.json text
+
+# Unity/engine asset binaries
+*.unity binary
+*.prefab binary
+*.mat binary
+*.asset binary
+*.controller binary
+*.anim binary
+
+# C# files use CRLF on Windows
+*.cs text eol=crlf
